@@ -30,7 +30,7 @@ export function Pie() {
         </div>
         <div className="pie__inf">
           <p className="caption">Fotos: publicaciones públicas de Instagram y TikTok {INFO.usuario}</p>
-          <p className="caption">Demo de diseño por abanto.dev · no es el sitio oficial</p>
+          <p className="caption pie__credito">Demo de diseño por <a href="https://frank-abanto.pages.dev/" target="_blank" rel="noopener">abanto.dev</a> · no es el sitio oficial</p>
         </div>
       </div>
     </footer>

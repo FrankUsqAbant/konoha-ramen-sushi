@@ -17,7 +17,7 @@ export function App() {
     <div id="inicio">
       <a className="skip" href="#carta">Saltar a la carta</a>
       <div className="franja-demo" role="note">
-        Demo de diseño por abanto.dev · no es el sitio oficial
+        Demo de diseño por <a href="https://frank-abanto.pages.dev/" target="_blank" rel="noopener">abanto.dev</a> · no es el sitio oficial
       </div>
       <Cabecera />
       <main>
