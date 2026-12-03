@@ -8,3 +8,4 @@
 
 Demo de acceso libre: cualquiera puede verla en la página pública.
 Demo de diseño por [abanto.dev](https://frank-abanto.pages.dev/) · no es el sitio oficial del negocio.
+Código bajo licencia MIT (ver LICENSE); las fotos y la marca pertenecen al negocio.
