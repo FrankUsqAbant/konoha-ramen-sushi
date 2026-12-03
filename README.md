@@ -6,4 +6,5 @@
 
 # Konoha Ramen &amp; Sushi
 
+Demo de acceso libre: cualquiera puede verla en la página pública.
 Demo de diseño por [abanto.dev](https://abanto.dev) · no es el sitio oficial del negocio.
