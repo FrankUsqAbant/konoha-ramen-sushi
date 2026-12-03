@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="640" height="460" viewBox="0 0 640 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Calles" clip-path="url(#clip0_0_28)">
+<g id="Group">
+<path id="Vector" d="M-10 110L650 76" stroke="#3A3028"/>
+<path id="Vector_2" d="M-10 396L650 380" stroke="#3A3028"/>
+<path id="Vector_3" d="M96 -10L150 470" stroke="#3A3028"/>
+<path id="Vector_4" d="M470 -10L440 470" stroke="#3A3028"/>
+<path id="Vector_5" d="M36 -10L-10 200" stroke="#3A3028"/>
+<path id="Vector_6" d="M560 -10L610 470" stroke="#3A3028"/>
+</g>
+<path id="Vector_7" d="M-10 262L650 226" stroke-width="2" stroke="#6B5D4F"/>
+<path id="Vector_8" d="M318 -10L344 470" stroke-width="1.5" stroke="#4D4036"/>
+<path id="Vector_9" d="M351 244C351 255.046 342.046 264 331 264C319.954 264 311 255.046 311 244C311 232.954 319.954 224 331 224C342.046 224 351 232.954 351 244Z" stroke="#FA9940" stroke-opacity="0.4"/>
+<path id="Vector_10" d="M331 250C334.314 250 337 247.314 337 244C337 240.686 334.314 238 331 238C327.686 238 325 240.686 325 244C325 247.314 327.686 250 331 250Z" fill="#FA9940"/>
+</g>
+<defs>
+<clipPath id="clip0_0_28">
+<rect width="640" height="460" fill="white"/>
+</clipPath>
+</defs>
+</svg>
