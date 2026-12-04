@@ -6,7 +6,7 @@ export const INFO = {
   lemaFuente: 'Presentación oficial de su página de Facebook',
   direccion: 'Arnaldo Márquez 442',
   direccionCompleta: 'Arnaldo Márquez 442, Cajamarca',
-  horario: 'Horario por confirmar',
+  horario: 'Consulta el horario por teléfono',
   telVisible: '+51 953 053 815',
   telHref: 'tel:+51953053815',
   telPlano: '+51953053815',
