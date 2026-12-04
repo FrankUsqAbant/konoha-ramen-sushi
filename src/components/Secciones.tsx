@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { AMBIENTE, INFO } from '../data/konoha';
-import { CartelAbierto } from './CartelAbierto';
 import { Boton, Etiqueta, Flecha, Hanko } from './ui';
 import { asset } from '../lib/asset';
 
@@ -158,12 +157,7 @@ export function Ubicacion() {
           </h2>
         </div>
         <figure className="croquis" data-reveal>
-          <img src={asset('img/croquis.svg')} width={640} height={460} alt="" aria-hidden="true" />
-          <span className="croquis__pulso" aria-hidden="true" />
-          <figcaption>
-            <span className="croquis__etiqueta">{INFO.direccion}</span>
-            <span className="croquis__nota">Croquis ilustrativo · no es un mapa real</span>
-          </figcaption>
+          <iframe className="croquis__mapa" title={`Mapa: ${INFO.direccionCompleta}`} src={`https://maps.google.com/maps?q=${encodeURIComponent('Konoha Ramen & Sushi, Arnaldo Márquez 442, Cajamarca')}&z=16&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
         </figure>
         <div className="ubicacion__datos">
           <div className="dato dato--borde" data-reveal>
@@ -173,8 +167,6 @@ export function Ubicacion() {
           <div className="dato dato--borde" data-reveal>
             <p className="eyebrow">Horario</p>
             <p className="dato__valor secundario">{INFO.horario}</p>
-            <span className="chip">Por confirmar</span>
-            <CartelAbierto />
           </div>
           <div data-reveal>
             <Boton variante="secundario" href={INFO.maps} target="_blank" rel="noopener" className="ubicacion__maps">
