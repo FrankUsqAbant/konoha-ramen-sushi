@@ -1,11 +1,16 @@
+<!-- Foto quieta para la revista y las tarjetas del perfil: <img src="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/preview.webp"> -->
+
+<p align="center"><a href="https://frankusqabant.github.io/konoha-ramen-sushi/">
+  <picture>
+    <source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/readme/portada-movil.svg">
+    <source media="(min-width: 1300px)" srcset="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/readme/portada.svg" width="838" height="524">
+    <img src="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/readme/portada.svg" width="100%" alt="La web de Konoha en uso: se busca la torta de makis en la carta y se arma el pedido sumando platos. Toca para abrirla.">
+  </picture>
+</a></p>
+
 <p align="center">
-  <a href="https://frankusqabant.github.io/konoha-ramen-sushi/">
-    <img src="assets/readme/hero.webp" alt="Hero de Konoha Ramen &amp; Sushi: mesa vista desde arriba, con el título «Ramen, makis y una noche en Konoha»." width="100%">
-  </a>
+  <a href="https://frankusqabant.github.io/konoha-ramen-sushi/#armador"><img src="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/readme/b-pedido.svg" height="42" alt="Armar un pedido"></a>&nbsp;
+  <a href="https://github.com/FrankUsqAbant/konoha-ramen-sushi/blob/main/docs/DETALLES.md"><img src="https://raw.githubusercontent.com/FrankUsqAbant/konoha-ramen-sushi/main/docs/readme/b-detalles.svg" height="42" alt="Cómo está hecha"></a>
 </p>
 
-# Konoha Ramen &amp; Sushi
-
-Demo de acceso libre: cualquiera puede verla en la página pública.
-Demo de diseño por [abanto.dev](https://frank-abanto.pages.dev/) · no es el sitio oficial del negocio.
-Código bajo licencia MIT (ver LICENSE); las fotos y la marca pertenecen al negocio.
+<p align="center"><sub>Muestra de diseño: no&nbsp;es&nbsp;el&nbsp;sitio&nbsp;oficial.<br>Hecha por <a href="https://frank-abanto.pages.dev/">Frank Abanto</a></sub></p>

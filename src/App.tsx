@@ -8,10 +8,12 @@ import { Pie } from './components/Pie';
 import { Ambiente, Cumple, Pedido, Ubicacion } from './components/Secciones';
 import { Boton } from './components/ui';
 import { INFO } from './data/konoha';
+import { abrirEnlace } from './lib/enlace';
 import { initMotion } from './lib/motion';
 
 export function App() {
   useEffect(() => initMotion(), []);
+  useEffect(() => abrirEnlace(), []);
 
   return (
     <div id="inicio">
